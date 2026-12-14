@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "sessionId": "01a2696d-d43d-73ff-af45-ad8fd594b12f",
+  "agentId": "SFAgent",
+  "created": "2026-12-12T08:45:37.282Z",
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp": "2026-12-12T08:45:37.282Z",
+      "role": "agent",
+      "summary": "Hi, I'm an AI assistant. How can I help you?",
+      "summaryTruncated": false,
+      "multiModal": null,
+      "traceFile": null,
+      "planId": null
+    }
+  ]
+}
