@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Claim Sub-Type --></label>
+    <name>Claim_Sub_Type__c</name>
+    <picklistValues>
+        <masterLabel>Burglary / Contents</masterLabel>
+        <translation><!-- Burglary / Contents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daycare Surgery</masterLabel>
+        <translation><!-- Daycare Surgery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitalization</masterLabel>
+        <translation><!-- Hospitalization --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maternity</masterLabel>
+        <translation><!-- Maternity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minor Damage</masterLabel>
+        <translation><!-- Minor Damage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Third-Party Liability</masterLabel>
+        <translation><!-- Third-Party Liability --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total Loss</masterLabel>
+        <translation><!-- Total Loss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vehicle Theft</masterLabel>
+        <translation><!-- Vehicle Theft --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select like PaymentGateway_Charge --></help>
+    <label><!-- Integration Name --></label>
+    <name>Integration_Name_Integration_Name_c_Tex__c</name>
+</CustomFieldTranslation>

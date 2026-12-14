@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Claim Type --></label>
+    <name>Claim_Type__c</name>
+    <picklistValues>
+        <masterLabel>Accident</masterLabel>
+        <translation><!-- Accident --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health</masterLabel>
+        <translation><!-- Health --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Theft</masterLabel>
+        <translation><!-- Theft --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

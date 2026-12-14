@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Reg_No_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Policy_Type__c, &quot;Vehicle&quot;),
+    ISBLANK(Vehicle_Reg_No__c)
+)</errorConditionFormula>
+    <errorDisplayField>Vehicle_Reg_No__c</errorDisplayField>
+    <errorMessage>Vehicle Registration Number is required for Vehicle policies.</errorMessage>
+</ValidationRule>
