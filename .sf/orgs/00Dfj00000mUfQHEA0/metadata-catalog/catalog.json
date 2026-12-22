@@ -1,9 +1,78 @@
 {
   "version": 2,
   "orgId": "00Dfj00000mUfQHEA0",
-  "writtenAt": "2026-12-14T15:00:48.277Z",
-  "generation": 622,
-  "inventory": [],
+  "writtenAt": "2026-12-22T02:50:20.875Z",
+  "generation": 647,
+  "inventory": [
+    {
+      "xmlName": "ApexClass",
+      "observedAt": "2026-12-22T02:50:18.139Z",
+      "complete": true,
+      "components": [
+        {
+          "fullName": "devedapp__DeveloperEditionUtils",
+          "namespacePrefix": "devedapp",
+          "manageableState": "installed",
+          "fileName": "classes/devedapp__DeveloperEditionUtils.cls",
+          "lastModifiedByName": "OrgFarm EPIC",
+          "lastModifiedDate": "2026-10-26T10:36:08.000Z"
+        },
+        {
+          "fullName": "devedapp__DeveloperEditionUtilsTest",
+          "namespacePrefix": "devedapp",
+          "manageableState": "installed",
+          "fileName": "classes/devedapp__DeveloperEditionUtilsTest.cls",
+          "lastModifiedByName": "OrgFarm EPIC",
+          "lastModifiedDate": "2026-10-26T10:36:08.000Z"
+        },
+        {
+          "fullName": "devedapp__PostInstallScript",
+          "namespacePrefix": "devedapp",
+          "manageableState": "installed",
+          "fileName": "classes/devedapp__PostInstallScript.cls",
+          "lastModifiedByName": "OrgFarm EPIC",
+          "lastModifiedDate": "2026-10-26T10:36:08.000Z"
+        },
+        {
+          "fullName": "devedapp__PostInstallScriptTest",
+          "namespacePrefix": "devedapp",
+          "manageableState": "installed",
+          "fileName": "classes/devedapp__PostInstallScriptTest.cls",
+          "lastModifiedByName": "OrgFarm EPIC",
+          "lastModifiedDate": "2026-10-26T10:36:08.000Z"
+        },
+        {
+          "fullName": "OpportunityHandler",
+          "manageableState": "unmanaged",
+          "fileName": "classes/OpportunityHandler.cls",
+          "lastModifiedByName": "Dev User",
+          "lastModifiedDate": "2026-12-21T14:17:07.000Z"
+        },
+        {
+          "fullName": "PolicyTriggerHandler",
+          "manageableState": "unmanaged",
+          "fileName": "classes/PolicyTriggerHandler.cls",
+          "lastModifiedByName": "Admin User",
+          "lastModifiedDate": "2026-12-14T11:30:17.000Z"
+        },
+        {
+          "fullName": "PolicyTriggerHandlerTest",
+          "manageableState": "unmanaged",
+          "fileName": "classes/PolicyTriggerHandlerTest.cls",
+          "lastModifiedByName": "Admin User",
+          "lastModifiedDate": "2026-12-14T11:30:17.000Z"
+        },
+        {
+          "fullName": "TheDemoClass",
+          "manageableState": "unmanaged",
+          "fileName": "classes/TheDemoClass.cls",
+          "lastModifiedByName": "Dev User",
+          "lastModifiedDate": "2026-12-21T12:31:15.000Z"
+        }
+      ],
+      "folders": []
+    }
+  ],
   "sobjects": {
     "descriptions": [
       {
@@ -9053,7 +9122,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActionLinkGroupTemplate",
@@ -9062,7 +9131,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActivationPlatform",
@@ -9071,7 +9140,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActivationPlatformActvAttr",
@@ -9080,7 +9149,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActivationPlatformField",
@@ -9089,7 +9158,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActvPfrmDataConnectorS3",
@@ -9098,7 +9167,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActvPlatformAdncIdentifier",
@@ -9107,7 +9176,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActvPlatformFieldValue",
@@ -9116,7 +9185,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ActvPlatformOAuthConnector",
@@ -9125,7 +9194,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiAgentDefinition",
@@ -9134,7 +9203,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiAgentDefinitionVersion",
@@ -9143,7 +9212,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiAgentScorerDefinition",
@@ -9152,7 +9221,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AIApplication",
@@ -9161,7 +9230,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AIApplicationConfig",
@@ -9170,7 +9239,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiAuthoringBundle",
@@ -9178,7 +9247,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiEvaluationDefinition",
@@ -9187,7 +9256,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiResponseFormat",
@@ -9198,18 +9267,7 @@
       "childXmlNames": [
         "AiResponseFormatIstr"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
-    },
-    {
-      "xmlName": "AIScoringModelDefinition",
-      "directoryName": "aiScoringModelDefinitions",
-      "suffix": "aiScoringModelDefinition",
-      "inFolder": false,
-      "metaFile": false,
-      "childXmlNames": [
-        "AIScoringModelDefVersion"
-      ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiSurface",
@@ -9221,7 +9279,7 @@
         "AiSurfaceInput",
         "AiSurfaceInstruction"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AiTestingDefinition",
@@ -9230,7 +9288,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AIWorksheetTemplate",
@@ -9239,7 +9297,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AnalyticsDashboard",
@@ -9248,7 +9306,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AnalyticSnapshot",
@@ -9257,7 +9315,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AnalyticsVisualization",
@@ -9266,7 +9324,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AnalyticsWorkspace",
@@ -9275,7 +9333,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AnimationRule",
@@ -9284,7 +9342,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexClass",
@@ -9293,7 +9351,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexComponent",
@@ -9302,7 +9360,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexEmailNotifications",
@@ -9311,7 +9369,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexPage",
@@ -9320,7 +9378,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexTestSuite",
@@ -9329,7 +9387,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApexTrigger",
@@ -9338,7 +9396,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApiNamedQuery",
@@ -9347,7 +9405,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AppFrameworkApp",
@@ -9356,7 +9414,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AppFrameworkTemplateBundle",
@@ -9364,7 +9422,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AppMenu",
@@ -9373,7 +9431,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AppointmentAssignmentPolicy",
@@ -9382,7 +9440,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AppointmentSchedulingPolicy",
@@ -9391,7 +9449,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ApprovalProcess",
@@ -9400,7 +9458,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AssignmentRules",
@@ -9411,7 +9469,7 @@
       "childXmlNames": [
         "AssignmentRule"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AuraDefinitionBundle",
@@ -9419,7 +9477,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AuthProvider",
@@ -9428,7 +9486,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "AutoResponseRules",
@@ -9439,7 +9497,7 @@
       "childXmlNames": [
         "AutoResponseRule"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "BlacklistedConsumer",
@@ -9448,7 +9506,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Bot",
@@ -9459,7 +9517,7 @@
       "childXmlNames": [
         "BotVersion"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "BotBlock",
@@ -9470,7 +9528,7 @@
       "childXmlNames": [
         "BotBlockVersion"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "BotTemplate",
@@ -9479,7 +9537,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "BrandingSet",
@@ -9488,7 +9546,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "BriefcaseDefinition",
@@ -9497,7 +9555,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CallCenter",
@@ -9506,7 +9564,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CallCenterRoutingMap",
@@ -9515,7 +9573,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CallCoachingMediaProvider",
@@ -9524,7 +9582,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CanvasMetadata",
@@ -9533,7 +9591,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CatalogedApi",
@@ -9542,7 +9600,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CatalogedApiArtifactVersionInfo",
@@ -9551,7 +9609,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CatalogedApiVersion",
@@ -9560,7 +9618,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Certificate",
@@ -9569,7 +9627,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ChannelLayout",
@@ -9578,7 +9636,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ChatterExtension",
@@ -9587,7 +9645,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ChoiceList",
@@ -9596,7 +9654,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CleanDataService",
@@ -9605,7 +9663,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Community",
@@ -9614,7 +9672,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConnectedApp",
@@ -9623,7 +9681,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConstraintOptDef",
@@ -9632,7 +9690,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ContentAsset",
@@ -9641,7 +9699,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ContentTypeBundle",
@@ -9650,7 +9708,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ContentWorkspacePermission",
@@ -9659,7 +9717,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConversationChannelDefinition",
@@ -9668,7 +9726,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConversationMessageDefinition",
@@ -9677,7 +9735,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConversationVendorInfo",
@@ -9686,7 +9744,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ConvIntelligenceSignalRule",
@@ -9695,7 +9753,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CorsWhitelistOrigin",
@@ -9704,7 +9762,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CspTrustedSite",
@@ -9713,7 +9771,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomApplication",
@@ -9722,7 +9780,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomApplicationComponent",
@@ -9731,7 +9789,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomFeedFilter",
@@ -9740,7 +9798,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomHelpMenuSection",
@@ -9749,7 +9807,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomIndex",
@@ -9758,7 +9816,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomLabels",
@@ -9769,7 +9827,7 @@
       "childXmlNames": [
         "CustomLabel"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomMetadata",
@@ -9778,7 +9836,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomNotificationType",
@@ -9787,7 +9845,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomObject",
@@ -9807,7 +9865,7 @@
         "ValidationRule",
         "WebLink"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomObjectBinding",
@@ -9816,7 +9874,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomObjectTranslation",
@@ -9825,7 +9883,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomPageWebLink",
@@ -9834,7 +9892,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomPermission",
@@ -9843,7 +9901,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomSite",
@@ -9852,7 +9910,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "CustomTab",
@@ -9861,7 +9919,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Dashboard",
@@ -9870,7 +9928,7 @@
       "inFolder": true,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataCalcInsightTemplate",
@@ -9879,7 +9937,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataCategoryGroup",
@@ -9888,7 +9946,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataCleanRoomProvider",
@@ -9897,7 +9955,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataConnector",
@@ -9909,7 +9967,7 @@
         "DataConnectorAttribute",
         "DataConnectorError"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataConnectorIngestApi",
@@ -9918,7 +9976,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataConnectorS3",
@@ -9927,7 +9985,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataKitObjectDependency",
@@ -9936,7 +9994,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataKitObjectTemplate",
@@ -9945,7 +10003,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataObjectBuildOrgTemplate",
@@ -9954,7 +10012,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataObjectSearchIndexConf",
@@ -9963,7 +10021,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataPackageKitDefinition",
@@ -9972,7 +10030,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataPackageKitObject",
@@ -9981,7 +10039,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataSource",
@@ -9990,7 +10048,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataSourceBundleDefinition",
@@ -9999,7 +10057,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataSourceObject",
@@ -10010,7 +10068,7 @@
       "childXmlNames": [
         "DataSourceField"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataSourceTenant",
@@ -10019,7 +10077,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataSrcDataModelFieldMap",
@@ -10028,7 +10086,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataStreamDefinition",
@@ -10039,7 +10097,7 @@
       "childXmlNames": [
         "MktDataConnectionSrcParam"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataStreamTemplate",
@@ -10050,7 +10108,7 @@
       "childXmlNames": [
         "DataConnectionParamTmpl"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DataWeaveResource",
@@ -10059,7 +10117,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DebugLevel",
@@ -10068,7 +10126,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DelegateGroup",
@@ -10077,7 +10135,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DgtAssetMgmtProvider",
@@ -10086,7 +10144,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DgtAssetMgmtPrvdLghtCpnt",
@@ -10095,7 +10153,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DigitalExperienceBundle",
@@ -10106,7 +10164,7 @@
       "childXmlNames": [
         "DigitalExperience"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DocProcDefinition",
@@ -10115,7 +10173,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Document",
@@ -10123,7 +10181,7 @@
       "inFolder": true,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "DuplicateRule",
@@ -10132,7 +10190,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EclairGeoData",
@@ -10141,7 +10199,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmailServicesFunction",
@@ -10150,7 +10208,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmailTemplate",
@@ -10159,7 +10217,7 @@
       "inFolder": true,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmbeddedServiceBranding",
@@ -10168,7 +10226,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmbeddedServiceConfig",
@@ -10177,7 +10235,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmbeddedServiceFlowConfig",
@@ -10186,7 +10244,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EmbeddedServiceMenuSettings",
@@ -10195,7 +10253,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EnablementProgramDefinition",
@@ -10204,7 +10262,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EngmtChannelTypeConfig",
@@ -10213,7 +10271,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EntitlementProcess",
@@ -10222,7 +10280,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EntitlementTemplate",
@@ -10231,7 +10289,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EscalationRules",
@@ -10242,7 +10300,7 @@
       "childXmlNames": [
         "EscalationRule"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "EventRelayConfig",
@@ -10251,7 +10309,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExperienceContainer",
@@ -10260,7 +10318,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExperiencePropertyTypeBundle",
@@ -10269,7 +10327,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtDataTranObjectTemplate",
@@ -10280,7 +10338,7 @@
       "childXmlNames": [
         "ExtDataTranFieldTemplate"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalAIModel",
@@ -10289,7 +10347,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalAuthIdentityProvider",
@@ -10298,7 +10356,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalClientApplication",
@@ -10307,7 +10365,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalCredential",
@@ -10316,7 +10374,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalDataConnector",
@@ -10327,7 +10385,7 @@
       "childXmlNames": [
         "ExternalDataTranObject"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalDataSource",
@@ -10338,7 +10396,7 @@
       "childXmlNames": [
         "ExternalDataSrcDescriptor"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExternalServiceRegistration",
@@ -10347,7 +10405,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppCanvasSettings",
@@ -10356,7 +10414,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppConfigurablePolicies",
@@ -10365,7 +10423,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppGlobalOauthSettings",
@@ -10374,7 +10432,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppMobileConfigurablePolicies",
@@ -10383,7 +10441,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppMobileSettings",
@@ -10392,7 +10450,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppNotificationSettings",
@@ -10401,7 +10459,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppOauthConfigurablePolicies",
@@ -10410,7 +10468,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppOauthSecuritySettings",
@@ -10419,7 +10477,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppOauthSettings",
@@ -10428,7 +10486,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppPushConfigurablePolicies",
@@ -10437,7 +10495,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppPushSettings",
@@ -10446,7 +10504,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ExtlClntAppSamlConfigurablePolicies",
@@ -10455,7 +10513,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FieldRestrictionRule",
@@ -10464,7 +10522,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FieldSrcTrgtRelationship",
@@ -10473,7 +10531,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FlexiPage",
@@ -10482,7 +10540,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Flow",
@@ -10491,7 +10549,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FlowCategory",
@@ -10500,7 +10558,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FlowDefinition",
@@ -10509,7 +10567,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FlowTest",
@@ -10518,7 +10576,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "FlowValueMap",
@@ -10527,7 +10585,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GatewayProviderPaymentMethodType",
@@ -10536,7 +10594,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GenAiFunction",
@@ -10545,7 +10603,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GenAiPlannerBundle",
@@ -10554,7 +10612,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GenAiPlugin",
@@ -10563,7 +10621,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GenAiPromptTemplate",
@@ -10572,7 +10630,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GenAiPromptTemplateActv",
@@ -10581,7 +10639,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GlobalValueSet",
@@ -10590,7 +10648,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "GlobalValueSetTranslation",
@@ -10599,7 +10657,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Group",
@@ -10608,7 +10666,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "HomePageComponent",
@@ -10617,7 +10675,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "HomePageLayout",
@@ -10626,7 +10684,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "IdpConfiguration",
@@ -10635,7 +10693,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "IframeWhiteListUrlSettings",
@@ -10644,7 +10702,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "InboundNetworkConnection",
@@ -10653,7 +10711,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "InternalDataConnector",
@@ -10662,7 +10720,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "InvocableActionExtension",
@@ -10671,7 +10729,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "IPAddressRange",
@@ -10680,7 +10738,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Layout",
@@ -10689,7 +10747,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LeadConvertSettings",
@@ -10698,7 +10756,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Letterhead",
@@ -10707,7 +10765,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningBolt",
@@ -10716,7 +10774,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningComponentBundle",
@@ -10724,7 +10782,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningExperienceTheme",
@@ -10733,7 +10791,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningMessageChannel",
@@ -10742,7 +10800,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningOnboardingConfig",
@@ -10751,7 +10809,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningOutApp",
@@ -10760,7 +10818,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LightningTypeBundle",
@@ -10769,7 +10827,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "LiveChatSensitiveDataRule",
@@ -10778,7 +10836,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MailAppOwaWhitelist",
@@ -10787,7 +10845,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ManagedContentType",
@@ -10796,7 +10854,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ManagedEventSubscription",
@@ -10805,7 +10863,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MarketSegmentDefinition",
@@ -10814,7 +10872,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MatchingRules",
@@ -10825,7 +10883,7 @@
       "childXmlNames": [
         "MatchingRule"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "McpServerDefinition",
@@ -10834,7 +10892,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MessagingChannel",
@@ -10843,7 +10901,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MilestoneType",
@@ -10852,7 +10910,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MktCalcInsightObjectDef",
@@ -10861,7 +10919,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MktDataConnection",
@@ -10873,7 +10931,7 @@
         "MktDataConnectionCred",
         "MktDataConnectionParam"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MktDataConnectionSrcParam",
@@ -10882,7 +10940,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MktDatalakeSrcKeyQualifier",
@@ -10891,7 +10949,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MktDataTranObject",
@@ -10902,7 +10960,7 @@
       "childXmlNames": [
         "MktDataTranField"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MLDataDefinition",
@@ -10911,7 +10969,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MlDomain",
@@ -10920,7 +10978,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MlModelConnection",
@@ -10929,7 +10987,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MlModelSchema",
@@ -10938,7 +10996,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MLPredictionDefinition",
@@ -10947,7 +11005,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MLRecommendationDefinition",
@@ -10956,7 +11014,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MobileApplicationDetail",
@@ -10965,7 +11023,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MutingPermissionSet",
@@ -10974,7 +11032,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "MyDomainDiscoverableLogin",
@@ -10983,7 +11041,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "NamedCredential",
@@ -10992,7 +11050,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "NetworkBranding",
@@ -11001,7 +11059,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "NotificationTypeConfig",
@@ -11010,7 +11068,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "OauthCustomScope",
@@ -11019,7 +11077,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "OauthTokenExchangeHandler",
@@ -11028,7 +11086,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ObjectSourceTargetMap",
@@ -11037,7 +11095,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "OmniSupervisorConfig",
@@ -11046,7 +11104,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "OutboundNetworkConnection",
@@ -11055,7 +11113,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PathAssistant",
@@ -11064,7 +11122,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PaymentGatewayProvider",
@@ -11073,7 +11131,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PermissionSet",
@@ -11082,7 +11140,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PermissionSetGroup",
@@ -11091,7 +11149,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PermissionSetLicenseDefinition",
@@ -11100,7 +11158,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PlatformCachePartition",
@@ -11109,7 +11167,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PlatformEventChannel",
@@ -11118,7 +11176,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PlatformEventChannelMember",
@@ -11127,7 +11185,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PlatformEventMigration",
@@ -11136,7 +11194,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PlatformEventSubscriberConfig",
@@ -11145,7 +11203,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PostTemplate",
@@ -11154,7 +11212,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PresenceDeclineReason",
@@ -11163,7 +11221,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PresenceUserConfig",
@@ -11172,7 +11230,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PrivacyPolicyDefinition",
@@ -11181,7 +11239,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ProcessFlowMigration",
@@ -11190,7 +11248,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ProductAttributeSet",
@@ -11199,7 +11257,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ProfilePasswordPolicy",
@@ -11208,7 +11266,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ProfileSessionSetting",
@@ -11217,7 +11275,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Prompt",
@@ -11226,7 +11284,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PublicKeyCertificate",
@@ -11235,7 +11293,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "PublicKeyCertificateSet",
@@ -11244,7 +11302,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Queue",
@@ -11253,7 +11311,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "QueueRoutingConfig",
@@ -11262,7 +11320,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "QuickAction",
@@ -11271,7 +11329,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "RecommendationStrategy",
@@ -11280,7 +11338,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "RecordActionDeployment",
@@ -11289,7 +11347,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "RedirectWhitelistUrl",
@@ -11298,7 +11356,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "RemoteSiteSetting",
@@ -11307,7 +11365,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ReplyEmailConfig",
@@ -11316,7 +11374,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Report",
@@ -11325,7 +11383,7 @@
       "inFolder": true,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ReportType",
@@ -11334,7 +11392,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "RestrictionRule",
@@ -11343,7 +11401,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Role",
@@ -11352,7 +11410,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SamlSsoConfig",
@@ -11361,7 +11419,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ScopedAccess",
@@ -11370,7 +11428,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SearchCustomization",
@@ -11379,7 +11437,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SearchOrgWideObjectConfig",
@@ -11388,7 +11446,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SecurityCustomBaseline",
@@ -11397,7 +11455,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ServiceAISetupDefinition",
@@ -11406,7 +11464,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ServiceAISetupField",
@@ -11415,7 +11473,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ServiceChannel",
@@ -11424,7 +11482,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "ServicePresenceStatus",
@@ -11433,7 +11491,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Settings",
@@ -11442,7 +11500,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SharingRules",
@@ -11455,7 +11513,7 @@
         "SharingGuestRule",
         "SharingOwnerRule"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SharingSet",
@@ -11464,7 +11522,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SiteDotCom",
@@ -11473,7 +11531,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Skill",
@@ -11482,7 +11540,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SkillType",
@@ -11491,7 +11549,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SrvcMgmtCollabAppFldDef",
@@ -11500,7 +11558,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SrvcMgmtCollabAppObjDef",
@@ -11509,7 +11567,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "StandardValueSet",
@@ -11518,7 +11576,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "StandardValueSetTranslation",
@@ -11527,7 +11585,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "StaticDynamicValMapping",
@@ -11536,7 +11594,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "StaticResource",
@@ -11545,7 +11603,7 @@
       "inFolder": false,
       "metaFile": true,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "StreamingAppDataConnector",
@@ -11554,7 +11612,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "SynonymDictionary",
@@ -11563,7 +11621,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "TagSet",
@@ -11574,7 +11632,7 @@
       "childXmlNames": [
         "Tag"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "TopicsForObjects",
@@ -11583,7 +11641,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "TransactionSecurityPolicy",
@@ -11592,7 +11650,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Translations",
@@ -11601,7 +11659,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "UIBundle",
@@ -11610,7 +11668,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "UiFormatSpecificationSet",
@@ -11619,7 +11677,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "UiWidgetBundle",
@@ -11628,7 +11686,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "UserProvisioningConfig",
@@ -11637,7 +11695,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "WaveAnalyticAssetCollection",
@@ -11646,7 +11704,7 @@
       "inFolder": false,
       "metaFile": false,
       "childXmlNames": [],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     },
     {
       "xmlName": "Workflow",
@@ -11664,13 +11722,13 @@
         "WorkflowSend",
         "WorkflowTask"
       ],
-      "observedAt": "2026-12-11T14:55:54.475Z"
+      "observedAt": "2026-12-21T14:44:12.928Z"
     }
   ],
   "metadataListings": [
     {
       "xmlName": "ApexClass",
-      "observedAt": "2026-12-14T11:30:41.463Z",
+      "observedAt": "2026-12-21T14:44:16.359Z",
       "components": [
         {
           "fullName": "devedapp__DeveloperEditionUtils",
@@ -11705,6 +11763,13 @@
           "lastModifiedDate": "2026-10-26T10:36:08.000Z"
         },
         {
+          "fullName": "OpportunityHandler",
+          "manageableState": "unmanaged",
+          "fileName": "classes/OpportunityHandler.cls",
+          "lastModifiedByName": "Dev User",
+          "lastModifiedDate": "2026-12-21T14:17:07.000Z"
+        },
+        {
           "fullName": "PolicyTriggerHandler",
           "manageableState": "unmanaged",
           "fileName": "classes/PolicyTriggerHandler.cls",
@@ -11717,6 +11782,13 @@
           "fileName": "classes/PolicyTriggerHandlerTest.cls",
           "lastModifiedByName": "Admin User",
           "lastModifiedDate": "2026-12-14T11:30:17.000Z"
+        },
+        {
+          "fullName": "TheDemoClass",
+          "manageableState": "unmanaged",
+          "fileName": "classes/TheDemoClass.cls",
+          "lastModifiedByName": "Dev User",
+          "lastModifiedDate": "2026-12-21T12:31:15.000Z"
         }
       ]
     },
