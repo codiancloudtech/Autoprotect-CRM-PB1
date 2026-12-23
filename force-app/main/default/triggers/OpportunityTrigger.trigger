@@ -1,10 +1,12 @@
-trigger OpportunityTrigger on Opportunity (before insert) {
+trigger OpportunityTrigger on Opportunity (after update) {
 
-     if (Trigger.isAfter && Trigger.isUpdate) {
-
-        OpportunityHandler.handleAfterUpdate(
+    if (Trigger.isAfter && Trigger.isUpdate) {
+        OpportunityHandler.createDraftPolicies(
             Trigger.new,
             Trigger.oldMap
         );
+    }
 
-}}
+}
+
+
