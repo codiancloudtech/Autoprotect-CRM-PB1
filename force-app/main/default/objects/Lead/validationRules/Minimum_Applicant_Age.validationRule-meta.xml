@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Minimum_Applicant_Age</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Age__c)),
+    Age__c &lt; 18
+)</errorConditionFormula>
+    <errorMessage>Applicants must be at least 18 years old.</errorMessage>
+</ValidationRule>
