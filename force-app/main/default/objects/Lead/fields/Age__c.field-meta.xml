@@ -3,7 +3,7 @@
     <fullName>Age__c</fullName>
     <externalId>false</externalId>
     <label>Applicant Age</label>
-    <precision>18</precision>
+    <precision>3</precision>
     <required>false</required>
     <scale>0</scale>
     <trackFeedHistory>false</trackFeedHistory>

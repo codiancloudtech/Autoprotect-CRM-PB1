@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LeadConvertSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <allowOwnerChange>true</allowOwnerChange>
+    <objectMapping>
+        <inputObject>Lead</inputObject>
+        <mappingFields>
+            <inputField>Age__c</inputField>
+            <outputField>Applicant_Age__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>Email__c</inputField>
+            <outputField>Email__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>Policy_Type__c</inputField>
+            <outputField>Policy_Type__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>PAN__c</inputField>
+            <outputField>PAN__c</outputField>
+        </mappingFields>
+        <outputObject>Account</outputObject>
+    </objectMapping>
+    <objectMapping>
+        <inputObject>Lead</inputObject>
+        <mappingFields>
+            <inputField>Age__c</inputField>
+            <outputField>Applicant_Age__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>Policy_Type__c</inputField>
+            <outputField>Policy_Type__c</outputField>
+        </mappingFields>
+        <outputObject>Opportunity</outputObject>
+    </objectMapping>
+    <opportunityCreationOptions>VisibleOptional</opportunityCreationOptions>
+</LeadConvertSettings>
