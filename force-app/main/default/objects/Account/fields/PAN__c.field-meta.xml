@@ -3,8 +3,8 @@
     <fullName>PAN__c</fullName>
     <externalId>false</externalId>
     <label>PAN Number</label>
-    <length>10</length>
-    <required>true</required>
+    <length>12</length>
+    <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
     <type>Text</type>
     <unique>false</unique>
